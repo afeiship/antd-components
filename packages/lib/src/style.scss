@@ -286,3 +286,9 @@
 .ac-input-token {
   display: flex;
 }
+
+.ac-editable-tag-group .ant-tags {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
