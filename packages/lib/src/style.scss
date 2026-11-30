@@ -39,7 +39,9 @@
 }
 
 .ac-editable-tag-group {
-  //display: inline-block;
+  display: flex;
+  align-items: center;
+  gap: 4px;
 
   .ant-tag {
     //margin-bottom: 5px;
@@ -285,10 +287,4 @@
 .ac-input-copyable,
 .ac-input-token {
   display: flex;
-}
-
-.ac-editable-tag-group .ant-tags {
-  display: flex;
-  align-items: center;
-  gap: 4px;
 }
